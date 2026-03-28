@@ -1,14 +1,4 @@
-<p align="center">
-  <h1 align="center">🔀 PyGit</h1>
-  <p align="center">
-    <strong>A from-scratch Git implementation in pure Python — zero external dependencies.</strong>
-  </p>
-  <p align="center">
-    <a href="https://www.python.org/downloads/"><img src="https://img.shields.io/badge/python-3.7%2B-blue?logo=python&logoColor=white" alt="Python 3.7+"></a>
-    <a href="#license"><img src="https://img.shields.io/badge/license-MIT-green" alt="MIT License"></a>
-    <a href="https://youtu.be/g2cfjDENSyw"><img src="https://img.shields.io/badge/YouTube-tutorial-red?logo=youtube&logoColor=white" alt="YouTube Tutorial"></a>
-  </p>
-</p>
+
 
 ---
 
